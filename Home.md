@@ -1,1 +1,3 @@
-Welcome to the wdc-2018-pwa-workshp wiki!
+# Welcome
+
+In this wiki, you can find our labs. Pick a lab from the sidebar.
