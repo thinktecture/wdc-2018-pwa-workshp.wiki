@@ -4,7 +4,7 @@ In a Progressive Web App, the JSON-based [Web App Manifest](https://w3c.github.i
 
 # 1. Switch Branch
 
-Please run the following commands on your command line, e.g. in the root `wdc-2018-pwa-workshp` root folder:
+Please run the following commands on your command line, e.g. in the root `wdc-2018-pwa-workshop` root folder:
 
 ```
 $ git reset --hard

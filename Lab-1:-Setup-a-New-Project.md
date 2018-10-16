@@ -2,7 +2,7 @@ In this first lab, we’ll cover how to migrate an existing (non-Service Worker)
 
 # 1. Switch Branch
 
-Please run the following commands on your command line, e.g. in the root `wdc-2018-pwa-workshp` root folder:
+Please run the following commands on your command line, e.g. in the root `wdc-2018-pwa-workshop` root folder:
 
 ```
 $ git reset --hard
